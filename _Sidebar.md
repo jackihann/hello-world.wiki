@@ -1,3 +1,0 @@
-1. TEST1
-2. TEST2
-3. TEST3
